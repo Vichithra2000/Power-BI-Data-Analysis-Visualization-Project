@@ -33,12 +33,10 @@ Y-axis: Count of Order ID
 
 ### 3. Layoffs by Location (Employee_Layoffs.xlsx)
 
-    Visual Type: Pie Chart
+ Visual Type: Pie Chart
 
-    Purpose: Displays the proportional distribution of employee layoffs across different cities/locations.
+Purpose: Displays the proportional distribution of employee layoffs across different cities/locations.
 
-    Configuration:
+Configuration:
 
-    Legend: Location
-
-    Values: Sum of Total_Laid_Off
+Legend: Location
