@@ -20,17 +20,17 @@ X-axis: Country
 
 Y-axis: Count of Order ID (or total orders)
 
-### 2. Order Trend Over Time (Customer_Data.xlsx)
+2. Order Trend Over Time (Customer_Data.xlsx)
 
-    Visual Type: Line Chart
+Visual Type: Line Chart
 
-    Purpose: Tracks the volume of customer orders received per date to reveal seasonal trends and peak activity.
+Purpose: Tracks the volume of customer orders received per date to reveal seasonal trends and peak activity.
 
-    Configuration:
+Configuration:
 
-     X-axis: Date (formatted as Date data type and sorted chronologically in ascending order)
+X-axis: Date (formatted as Date data type and sorted chronologically in ascending order)
 
-     Y-axis: Count of Order ID 
+Y-axis: Count of Order ID 
 
 ### 3. Layoffs by Location (Employee_Layoffs.xlsx)
 
