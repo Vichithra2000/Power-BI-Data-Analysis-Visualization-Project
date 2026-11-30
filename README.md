@@ -48,6 +48,7 @@ Replicates the Total Price column by multiplying unit quantity by unit price for
    created Total Price = 'Customer Data'[Quantity] * 'Customer Data'[Price Per Unit ]
 
 Other Foemulas are ;
+  
   Total Sales = SUMX('Customer Data', 'Customer Data'[Quantity] * 'Customer Data'[Price Per Unit ])
   
   Largest Quantity = max('Customer Data'[Quantity])
