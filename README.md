@@ -19,8 +19,7 @@ Configuration:
 X-axis: Country
 
 Y-axis: Count of Order ID (or total orders)
-
-2. Order Trend Over Time (Customer_Data.xlsx)
+### 2. Order Trend Over Time (Customer_Data.xlsx)
 
 Visual Type: Line Chart
 
