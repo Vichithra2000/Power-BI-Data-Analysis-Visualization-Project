@@ -8,7 +8,17 @@ This repository contains the Power BI dashboard and DAX calculations built for S
 
  Employee_Layoffs.xlsx – Global company layoff records segmented by location, industry, and funds raised
 ## Visualizations & Report Components
-  
+### 1. Countries with Highest Order Placements (Amazingcart.xlsx)
+
+Visual Type: Clustered Column Chart
+
+Purpose: Compares total order placements across different countries to highlight top-performing regions.
+
+Configuration:
+
+X-axis: Country
+
+Y-axis: Count of Order ID (or total orders)
 
 ### 2. Order Trend Over Time (Customer_Data.xlsx)
 
