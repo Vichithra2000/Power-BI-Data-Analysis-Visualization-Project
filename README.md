@@ -40,3 +40,15 @@ Purpose: Displays the proportional distribution of employee layoffs across diffe
 Configuration:
 
 Legend: Location
+## Calculated Columns & DAX Measures
+Calculated Column (Customer Data)
+Replicates the Total Price column by multiplying unit quantity by unit price for each row:
+   created Total Price = 'Customer Data'[Quantity] * 'Customer Data'[Price Per Unit ]
+Other Foemulas are ;
+  Total Sales = SUMX('Customer Data', 'Customer Data'[Quantity] * 'Customer Data'[Price Per Unit ])
+  Largest Quantity = max('Customer Data'[Quantity])
+  Smallest quantity = min('Customer Data'[Quantity])
+  Missing Records = COUNTBLANK(Employee_Layoffs[Total_Laid_Off])
+  Total sales = SUM('Customer Data'[Total Price ])
+  Total_numof_rows = COUNTROWS('Customer Data')
+  Valid Records = COUNT('Customer Data'[Quantity])
