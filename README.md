@@ -10,26 +10,26 @@ This repository contains the Power BI dashboard and DAX calculations built for S
 ## Visualizations & Report Components
   
 
-## 2. Order Trend Over Time (Customer_Data.xlsx)
+### 2. Order Trend Over Time (Customer_Data.xlsx)
 
-  Visual Type: Line Chart
+    Visual Type: Line Chart
 
-  Purpose: Tracks the volume of customer orders received per date to reveal seasonal trends and peak activity.
+    Purpose: Tracks the volume of customer orders received per date to reveal seasonal trends and peak activity.
 
-  Configuration:
+    Configuration:
 
-   X-axis: Date (formatted as Date data type and sorted chronologically in ascending order)
+     X-axis: Date (formatted as Date data type and sorted chronologically in ascending order)
 
-   Y-axis: Count of Order ID 
+     Y-axis: Count of Order ID 
 
-## 3. Layoffs by Location (Employee_Layoffs.xlsx)
+### 3. Layoffs by Location (Employee_Layoffs.xlsx)
 
-  Visual Type: Pie Chart
+    Visual Type: Pie Chart
 
-  Purpose: Displays the proportional distribution of employee layoffs across different cities/locations.
+    Purpose: Displays the proportional distribution of employee layoffs across different cities/locations.
 
-  Configuration:
+    Configuration:
 
-  Legend: Location
+    Legend: Location
 
-  Values: Sum of Total_Laid_Off
+    Values: Sum of Total_Laid_Off
